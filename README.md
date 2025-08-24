@@ -1,0 +1,2 @@
+# zinet-muh
+simple calculator
